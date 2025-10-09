@@ -40,6 +40,7 @@ app.*.symbols
 app.*.map.json
 
 # Android Studio will place build artifacts here
+android/app/src/main/AndroidManifest.xml
 /android/app/debug
 /android/app/profile
 /android/app/release
@@ -47,5 +48,9 @@ app.*.map.json
 
 .env
 *.env
+# Variables de entorno con datos reales
+assets/.env.*
 
-android/app/src/main/AndroidManifest.xml
+# Permitir que se suban como ejemplos sin datos
+!assets/.env.*.example
+

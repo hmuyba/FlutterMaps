@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Bolivia 🇧🇴",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--dart-define=ENV_FILE_NAME=.env.bolivia"
+            ]
+        },
+        {
+            "name": "Peru 🇵🇪",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--dart-define=ENV_FILE_NAME=.env.peru"
+            ]
+        },
+        {
+            "name": "Argentina 🇦🇷",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--dart-define=ENV_FILE_NAME=.env.argentina"
+            ]
+        }
+    ]
+}
